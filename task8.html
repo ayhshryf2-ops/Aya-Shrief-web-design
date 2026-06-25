@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="task8.css">
+</head>
+<body>
+    <!-- part1 -->
+    <!-- nav bar -->
+    <div class="bg-img">
+        <nav class="navbar navbar-expand-lg bg-transparent ">
+            <div class="container-fluid w-75">
+                <a class="navbar-brand  fs-2 white-text " href="#">EcoSculpt</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link white-text" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle white-text" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="d-flex gap-4">
+                        <button class="btn btn-success px-5 text-white rounded-pill  " type="button">Login</button>
+                        <button class="btn  px-5 text bg-white rounded-pill" type="button">Sign up</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <hr class="border border-white opacity-75">
+        <!-- part2 -->
+        <div class="content pt-4">
+            <p class=" h1 display-1 fw-bold text-center w-50 white-text mx-auto custom-fs">
+                Gardens of Distinction
+            </p>
+            <p class="  fw-lighter text-center w-50 white-text mx-auto ">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas.
+            </p>
+
+            <p class="  fw-lighter text-center w-50 white-text mx-auto ">
+                Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.
+            </p>
+            <!-- 2btn -->
+            <div class="btn d-flex justify-content-center  gap-5">
+                <button type="button" class="btn btn-success p-3 text-white rounded-pill btn-lg fs-5 custom-w ">Get
+                    Started</button>
+                <button type="button" class="btn btn  p-3 text bg-white rounded-pill btn-lg custom-w">Learn
+                    More</button>
+            </div>
+            <!-- table -->
+            <div class="d-flex flex-row bg-white w-50  justify-content-center mx-auto gap-4  mt-4 rounded-4">
+                <!-- table content -->
+                <!-- col1 -->
+                <div class="p-2 justify-content-center text-center  border-end flex-fill">
+                    <span class="h1"> 15 <span class="text"> + </span></span>
+                    <p>Years Experience</p>
+                </div>
+                <!-- col2 -->
+                <div class="p-2 justify-content-center text-center border-end flex-fill">
+                    <span class="h1"> 10K <span class="text"> + </span></span>
+                    <p>Product</p>
+                </div>
+                <!-- col3 -->
+                <div class="p-2 justify-content-center text-center flex-fill ">
+                    <span class="h1"> 5K <span class="text"> + </span></span>
+                    <p>Satisfied Clients</p>
+                </div>
+
+            </div>
+
+
+
+
+        </div>
+    </div>
+    <!-- part2 -->
+    <section class="container py-5">
+        <div class=" w-75">
+            <h1 class="display-1  fw-bold mb-3">
+                <span> Caring For Your<span class="text"> Private Plants</span> <span>, Our Expertise</span>
+            </h1>
+            <p class="small w-75"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit
+                egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.</p>
+        </div>
+        <!-- cards&img -->
+        <div class=" d-flex gap-4 justify-content-between align-items-stretch pt-5 ">
+            <div class="w-50 d-flex flex-column gap-4 ">
+                <!-- card1 -->
+                <div class="card rounded-4 shadow-lg p-3 border-0 ">
+                    <div class="card-body">
+                        <img class=" pb-3" src="images/Vector (7).png">
+                        <h4 class="card-title pb-3"><span>Our</span><span class="text"> Mission</span></h4>
+                        <p class="card-text pb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus
+                            hendrerit suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat
+                            tincidunt eget at felis.</p>
+                    </div>
+                </div>
+                <!-- card2 -->
+                <div class="card mt-4 rounded-4  shadow-lg p-3 border-0 mt-2">
+                    <div class="card-body">
+                        <img class="pb-3" src="images/Vector (8).png">
+                        <h4 class="card-title pb-3"><span>Our</span><span class="text"> Vision</span></h4>
+                        <p class="card-text pb-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus
+                            hendrerit suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat
+                            tincidunt eget at felis.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="img  p-0 ">
+                <img class="rounded-4 align-items-stretch" src="images/image 2.png">
+            </div>
+        </div>
+    </section>
+    <!-- part3 -->
+    <section class="container py-5">
+        <div class="row">
+            <!-- img -->
+            <div class="img col-6 ">
+                <img class="img-fluid" src="images/Image Placeholder (4).png">
+            </div>
+            <!-- content -->
+                <div class="col-6">
+                    <h3 class="display-1  fw-bold mb-3">
+                        <span>They</span>
+                        <span class="text">Choose Us</span>
+                    </h3>
+                    <span class=" w-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit 
+                     suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat
+                     tincidunt eget at felis  nunc eget congue ante. Vivamus ut sapien .
+                    </span>
+                    <!-- d-flex img&content -->
+                     <!-- content one -->
+                        <div class="d-flex gap-4 pt-4">
+                            <img class="img-fluid" src="images/Icon (7).png">
+                            <span class=" fs-3 fw-bold ">Expertise</span>
+                        </div>
+                     <!-- content two -->
+                        <div class="d-flex gap-4 pt-4">
+                            <img class="img-fluid"  src="images/Icon (7).png">
+                            <span class=" fs-3 fw-bold ">Timeliness</span>
+                        </div>
+                     <!-- content three  -->
+                        <div class="d-flex gap-4 pt-4">
+                            <img class="img-fluid" src="images/Icon (7).png">
+                            <span class=" fs-3 fw-bold ">Customization</span>
+                        </div>
+                     <!-- content four -->
+                        <div class="d-flex gap-4 pt-4">
+                            <img class="img-fluid" src="images/Icon (7).png">
+                            <span class=" fs-3 fw-bold ">Quality Workmanship</span>
+                        </div>
+
+                </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section>
+    <!-- part4 -->
+    <section class="container py-5">
+        <div class=" w-50 ">
+            <h3 class="display-2  fw-bold mb-3 ">
+                <span> Our landscaping work and <span class="text">services</span></span>
+            </h3>
+            <p class="small gray-text ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis</p>
+        </div>
+        <!-- the cards row1  -->
+        <div class="row py-4">
+        <!-- card1 -->
+         <div class="col-4">
+             <div class="card rounded-4 shadow-lg p-3 border-0 bg-green ">
+                 <div class="card-body ">
+                     <img class=" pb-3" src="images/Vector (9).png">
+                     <h4 class="card-title pb-3 white-text"><span>Lawn Care</span></h4>
+                     <p class="card-text pb-3 white-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. </p>
+                 </div>
+             </div>
+         </div>
+         <!-- card2 -->
+          <div class="col-4">
+             <div class="card rounded-4 shadow-lg p-3 border-0  ">
+                 <div class="card-body ">
+                     <img class=" pb-3" src="images/Vector (10).png">
+                     <h4 class="card-title pb-3 "><span>Tree and</span><span class="text"> Shrub Care</span></h4>
+                     <p class="card-text pb-3 gray-text ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. </p>
+                 </div>
+             </div>
+         </div>
+         <!-- card3 -->
+          <div class="col-4">
+             <div class="card rounded-4 shadow-lg p-3 border-0  ">
+                 <div class="card-body ">
+                     <img class=" pb-3" src="images/Consultant.png">
+                     <h4 class="card-title pb-3 "><span>Free</span><span class="text"> Consultations </span></h4>
+                     <p class="card-text pb-3 gray-text ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. </p>
+                 </div>
+             </div>
+         </div>
+          
+         </div>
+         <!-- the cards row2 -->
+           <div class="row py-4">
+        <!-- card1 -->
+         <div class="col-4">
+             <div class="card rounded-4 shadow-lg p-3 border-0  ">
+                 <div class="card-body ">
+                     <img class=" pb-3" src="images/Vector (11).png">
+                     <h4 class="card-title pb-3 "><span>Garden </span><span class="text"> Design </span></h4>
+                     <p class="card-text pb-3 gray-text ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. </p>
+                 </div>
+             </div>
+         </div>
+         <!-- card2 -->
+          <div class="col-4">
+             <div class="card rounded-4 shadow-lg p-3 border-0  ">
+                 <div class="card-body ">
+                     <img class=" pb-3" src="images/Vector (12).png">
+                     <h4 class="card-title pb-3 "><span>Water</span><span class="text"> Features</span></h4>
+                     <p class="card-text pb-3 gray-text ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. </p>
+                 </div>
+             </div>
+         </div>
+         <!-- card3 -->
+          <div class="col-4">
+             <div class="card rounded-4 shadow-lg p-3 border-0  ">
+                 <div class="card-body ">
+                     <img class=" pb-3" src="images/Vector (13).png">
+                     <h4 class="card-title pb-3 "><span>Irrigation</span><span class="text"> Systems </span></h4>
+                     <p class="card-text pb-3 gray-text ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. </p>
+                 </div>
+             </div>
+         </div>
+          
+         </div>
+
+
+
+        </div>
+
+        
+
+    </section>
+    <!-- part5 -->
+    <section class="container py-5">
+            <!-- head content -->
+            <div class="text-center  py-4">
+                <h1 class="display-1  fw-bold mb-3">
+                    <span>Pricing </span>
+                    <span class="text">Table</span>
+                </h1>
+                <p class="small w-50 mx-auto "> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.</p>
+            </div>
+            <!-- the cards -->
+            <div class=" row ">
+                <!-- card one -->
+                    <div class="col-4 ">
+                        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                        <!-- Header -->
+                        <div class="d-flex justify-content-between align-items-center p-4 bg-green ">
+                            <h4 class=" text-white  fs-4 ">Basic Plan</h4>
+                            <span class="badge rounded-pill bg-white text px-4 py-3  fs-4  ">Package</span>
+                        </div>
+                        <div class="card-body p-0 ">
+                            <!--  card content -->
+                            <div class="text-center p-4">
+                            <h1 class="fw-bold mb-0 text display-2  ">$40.00</h1>
+                            <p class="text">/Per month</p>
+                            </div>
+                            <hr class=" p-0 border-0  bg-green h-s ">
+                            <!-- the list -->
+                             <div class="p-4">
+                                <ul class="list-unstyled text ">
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3  green-border ">
+                                         <img src="images/Group 47.png">
+                                        <span>Initial Consultation</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                         <img src="images/Group 47.png">
+                                        <span>Labor Costs</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                        <img src="images/Group 47.png">
+                                        <span>Materials and Plants</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                        <img src="images/Group 47.png">
+                                        <span>Equipment and Machinery</span>
+                                    </li>
+                                </ul>
+                                    <!-- btn -->
+                                <button class="btn w-100 text-white  py-3 rounded-pill bg-green mt-2  fw-bold ">Purchase</button>
+                            
+                             </div>
+                        </div>
+                    
+                        </div>
+                    </div>
+                <!-- card two -->
+                    <div class="col-4 ">
+                        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                        <!-- Header -->
+                        <div class="d-flex justify-content-between align-items-center p-4 bg-green ">
+                            <h4 class=" text-white  fs-4 ">Basic Plan</h4>
+                            <span class="badge rounded-pill bg-white text px-4 py-3  fs-4  ">Package</span>
+                        </div>
+                        <div class="card-body p-0 ">
+                            <!--  card content -->
+                            <div class="text-center p-4">
+                            <h1 class="fw-bold mb-0 text display-2  ">$40.00</h1>
+                            <p class="text">/Per month</p>
+                            </div>
+                            <hr class=" p-0 border-0  bg-green h-s ">
+                            <!-- the list -->
+                             <div class="p-4">
+                                <ul class="list-unstyled text ">
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3  green-border ">
+                                         <img src="images/Group 47.png">
+                                        <span>Initial Consultation</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                         <img src="images/Group 47.png">
+                                        <span>Labor Costs</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                        <img src="images/Group 47.png">
+                                        <span>Materials and Plants</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                        <img src="images/Group 47.png">
+                                        <span>Equipment and Machinery</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 green-border ">
+                                        <img src="images/Group 47.png">
+                                        <span>Permits and Inspection Fees</span>
+                                    </li>
+                                </ul>
+                                    <!-- btn -->
+                                <button class="btn w-100 text-white  py-3 rounded-pill bg-green mt-2  fw-bold ">Purchase</button>
+                            
+                             </div>
+                        </div>
+                    
+                        </div>
+                    </div>
+                <!-- card three  -->
+                    <div class="col-4 ">
+                        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                        <!-- Header -->
+                        <div class="d-flex justify-content-between align-items-center p-4 bg-white ">
+                            <h4 class=" text fs-4 ">Basic Plan</h4>
+                            <span class="badge rounded-pill  white-text bg-green px-4 py-3  fs-4  ">Package</span>
+                        </div>
+                        <div class="card-body p-0 bg-green ">
+                            <!--  card content -->
+                            <div class="text-center p-4">
+                            <h1 class="fw-bold mb-0 text display-2 white-text  ">$40.00</h1>
+                            <p class="white-text">/Per month</p>
+                            </div>
+                            <hr class=" p-0 border-0  bg-white h-s ">
+                            <!-- the list -->
+                             <div class="p-4">
+                                <ul class="list-unstyled white-text ">
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3  white-border ">
+                                         <img src="images/Group 47 (1).png">
+                                        <span>Initial Consultation</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3  white-border">
+                                         <img src="images/Group 47 (1).png">
+                                        <span>Labor Costs</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3  white-border ">
+                                        <img src="images/Group 47 (1).png">
+                                        <span>Materials and Plants</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3  white-border ">
+                                        <img src="images/Group 47 (1).png">
+                                        <span>Equipment and Machinery</span>
+                                    </li>
+                                    <li class="d-flex align-items-center gap-2 pb-3 mb-3 white-border ">
+                                        <img src="images/Group 47 (1).png">
+                                        <span>Permits and Inspection Fees</span>
+                                    </li>
+                                     <li class="d-flex align-items-center gap-2 pb-3 mb-3  white-border ">
+                                        <img src="images/Group 47 (1).png">
+                                        <span>Maintenance Packages</span>
+                                    </li>
+                                </ul>
+                                <!-- btn -->
+                                <button class="btn w-100 text bg-white  py-3 rounded-pill bg-green mt-2  fw-bold ">Purchase</button>
+                             </div>
+                        </div>
+                    
+                        </div>
+                    </div>>
+            </div>
+
+    </section>
+    <!-- part6 -->
+    <section class="container py-5">
+        <!-- the header -->
+      <div class="text-center  py-4">
+            <h1 class="display-1  fw-bold mb-3">
+                <span>Our</span>
+                <span class="text">Gallery</span>
+            </h1>
+            <p class="small w-50 mx-auto "> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit
+                suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.</p>
+        </div>
+        <!--  imges  -->
+         <div class=" py-1 mb-5">
+            <div class=" row mt-4 g-4  align-items-stretch">
+                <div class=" col-4 ">
+                    <img class="w-100 h-100 object-fit-cover border rounded-3" src="images/image 27.png">
+                </div>
+                <div class="col-4 ">
+                    <div class="row h-100">
+                        <div class="w-100 col-12 justify-content-center ">
+                            <div class="row">
+                                <div class="  col-6">
+                                    <img class=" w-100 h-100  border rounded-3 " src="images/image 26.png">
+                                </div>
+                                <div class="col-6">
+                                    <img class="w-100 h-100   border rounded-3" src="images/image 25.png">
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <div class="col-12 pt-1">
+                            <img class=" col-12  w-100 h-100 object-fit-cover border rounded-3 "
+                                src="images/Image Placeholder.png">
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="col-4 h-100">
+                    <img class=" w-100 h-100 object-fit-cover border rounded-3 " src="images/image 22 (1).png">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- part7 -->
+    <section class="container py-5">
+     <!-- the header -->
+        <div class="text-center  py-4">
+            <h1 class="  fw-bold mb-3 big-text">
+                <span>See What They Are Saying </span>
+                <span class="text">About EcoSculpt</span>
+            </h1>
+            <p class="small w-50 mx-auto "> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit
+                suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.
+            </p>
+        </div>
+     <!-- the cards -->
+      <!-- row one -->
+        <div class="row g-5 ">
+            <!-- card one -->
+            <div class="col-6">
+                <div class="card bg-green text-white shadow-lg border-0 rounded-4 position-relative overflow-visible">
+                    <!-- imges -->
+                    <img src="images/Image Placeholder (6).png"
+                        class="rounded-circle position-absolute top-50 translate-middle-y"
+                        style="width: 100px; height: 120px; left: -45px; object-fit: cover;">
+                    <!--  card content -->
+                    <div class="card-body ms-5 my-5">
+                        <p class="card-text">
+                            “ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nisi at est euismod volutpat.
+                        </p>
+                        <div class="d-flex  align-items-center pt-3 gap-y">
+                            <h5 class="card-title mb-0">Eko Susiloanto</h5>
+                            <img src="images/Frame 14.png">
+                        </div>
+                        <p class="card-text fs-6 mb-0">
+                            Regional Mobility Manager
+                        </p>
+                    </div>    
+                </div>  
+            </div>
+            <!-- card two -->
+            <div class="col-6">
+                <div class="card bg-white text shadow-lg border-0 rounded-4 position-relative overflow-visible">
+                    <!-- imges -->
+                    <img src="images/Image Placeholder (5).png"
+                        class="rounded-circle position-absolute top-50 translate-middle-y"
+                        style="width: 100px; height: 120px; left: -45px; object-fit: cover;">
+                    <!--  card content -->
+                    <div class="card-body ms-5 my-5">
+                        <p class="card-text gray-text">
+                            “ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nisi at est euismod volutpat.
+                        </p>
+                        <div class="d-flex  align-items-center pt-3 gap-y">
+                            <h5 class="card-title mb-0 dark-text">Tri Cahyono</h5>
+                            <img src="images/Frame 14.png">
+                        </div>
+                        <p class="card-text fs-6 mb-0 gray-text">
+                            Human Accounts Supervisor
+                        </p>
+                    </div>    
+                </div>  
+            </div>
+            <!-- card three -->
+            <div class="col-6">
+                <div class="card bg-white text shadow-lg border-0 rounded-4 position-relative overflow-visible">
+                    <!-- imges -->
+                    <img src="images/Image Placeholder (13).png"
+                        class="rounded-circle position-absolute top-50 translate-middle-y"
+                        style="width: 100px; height: 120px; left: -45px; object-fit: cover;">
+                    <!--  card content -->
+                    <div class="card-body ms-5 my-5">
+                        <p class="card-text gray-text">
+                            “ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nisi at est euismod volutpat.
+                        </p>
+                        <div class="d-flex  align-items-center pt-3 gap-y">
+                            <h5 class="card-title mb-0 dark-text">Tjandra Mangkualam</h5>
+                            <img src="images/Frame 14.png">
+                        </div>
+                        <p class="card-text fs-6 mb-0 gray-text">
+                            District Directives Producer
+                        </p>
+                    </div>    
+                </div>  
+            </div>
+            <!-- card four -->
+            <div class="col-6">
+                <div class="card bg-white text shadow-lg border-0 rounded-4 position-relative overflow-visible">
+                    <!-- imges -->
+                    <img src="images/Image Placeholder (8).png"
+                        class="rounded-circle position-absolute top-50 translate-middle-y"
+                        style="width: 100px; height: 120px; left: -45px; object-fit: cover;">
+                    <!--  card content -->
+                    <div class="card-body ms-5 my-5">
+                        <p class="card-text gray-text">
+                            “ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nisi at est euismod volutpat.
+                        </p>
+                        <div class="d-flex  align-items-center pt-3 gap-y">
+                            <h5 class="card-title mb-0 dark-text">Cak Mukidi</h5>
+                            <img src="images/Frame 14.png">
+                        </div>
+                        <p class="card-text fs-6 mb-0 gray-text">
+                            Forward Paradigm Manager
+                        </p>
+                    </div>    
+                </div>  
+            </div>
+        </div>
+    </section>
+    <!-- part8 -->
+    <section class="container py-5">
+    <!-- the head -->
+        <!-- <div class="text-center  py-4">
+            <h1 class="  fw-bold mb-3 big-text">
+                <span>Frequently Asked </span>
+                <span class="text"> Questions</span>
+            </h1>
+            <p class="small w-50 mx-auto "> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.
+            </p>
+        </div>
+        <!-- Accordion -->
+            <!-- <div class="accordion w-75 mx-auto" id="accordionExample">
+                <div class="accordion-item ">
+                    <h2 class="accordion-header ">
+                        <button class="accordion-button  bg-green  text-white " type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Accordion Item #1
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Accordion Item #2
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Accordion Item #3
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+     </section> -->
+     <!-- part9 -->
+    <section class="container ">
+       
+
+        <!-- <div class="container p-0 "> -->
+        <div class="text-center">
+            <h1 class="display-1  fw-bold mb-3">
+                <span>Blog And</span>
+                <span class="text">Articles</span>
+            </h1>
+            <p class="small w-50 mx-auto "> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit
+                suscipit egestas. Nunc eget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis.</p>
+        </div>
+        <div class="row mt-5 g-4">
+            <!--  the cards -->
+            <div class="col-md-4">
+                <div class="card  card1  border-0 w-100 ">
+
+                    <img class="rounded-4" src="images/Image Placeholder (2).png" class="card-img-top" alt="">
+
+                    <div class="card-body p-0">
+
+                        <p class="h6 mt-2 text">Tips</p>
+
+                        <h4 class="card-title">
+                            Choosing the Right Plants for Your Climate Zone
+                        </h4>
+
+                        <!-- icons row -->
+                        <div class="d-flex align-items-center gap-3 gray-text mb-2">
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (4).png" style="height:16px;">
+                                <span>10</span>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (5).png" style="height:16px;">
+                                <span>10K</span>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (6).png" style="height:16px;">
+                                <span>5 min ago</span>
+                            </div>
+
+                        </div>
+
+                        <!-- text -->
+                        <p class="card-text gray-text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas.
+                            Nuneget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis...
+                        </p>
+
+                        <!-- button -->
+                        <a href="#" class="btn bg-success text-white rounded-pill w-100">
+                            Read More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card  card2  border-0 w-100">
+
+                    <img class="rounded-4" src="images/image 23.png" class="card-img-top" alt="">
+
+                    <div class="card-body p-0">
+
+                        <p class="h6 mt-2 text">Insight</p>
+
+                        <h4 class="card-title">
+                            Choosing the Right Plants for Your Climate Zone
+                        </h4>
+
+                        <!-- icons row -->
+                        <div class="d-flex align-items-center gap-3 gray-text mb-2">
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (4).png" style="height:16px;">
+                                <span>50</span>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (5).png" style="height:16px;">
+                                <span>15K</span>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (6).png" style="height:16px;">
+                                <span>7 min ago</span>
+                            </div>
+
+                        </div>
+
+                        <!-- text -->
+                        <p class="card-text gray-text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas.
+                            Nuneget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis...
+                        </p>
+
+                        <!-- button -->
+                        <a href="#" class="btn bg-success text-white rounded-pill w-100">
+                            Read More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card  card3  border-0  w-100">
+
+                    <img class="rounded-4" src="images/Image Placeholder (3).png" class="card-img-top" alt="">
+
+                    <div class="card-body p-0">
+
+                        <p class="h6 mt-2 text">Insight</p>
+
+                        <h4 class="card-title">
+                            Choosing the Right Plants for Your Climate Zone
+                        </h4>
+
+                        <!-- icons row -->
+                        <div class="d-flex align-items-center gap-3 gray-text mb-2">
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (4).png" style="height:16px;">
+                                <span>100</span>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (5).png" style="height:16px;">
+                                <span>20K</span>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-1">
+                                <img src="images/Vector (6).png" style="height:16px;">
+                                <span>10 min ago</span>
+                            </div>
+
+                        </div>
+
+                        <!-- text -->
+                        <p class="card-text gray-text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas.
+                            Nuneget congue ante. Vivamus ut sapien et ex volutpat tincidunt eget at felis...
+                        </p>
+
+                        <!-- button -->
+                        <a href="#" class="btn bg-success text-white rounded-pill w-100">
+                            Read More
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </section>
+    <!-- part10 -->
+    <section class="container py-5">
+    <!-- the header --> 
+    <div class="text-center  py-4">
+        <h1 class="  fw-bold mb-3 big-text">
+            <span class="text"> Contact</span>
+            <span>us </span>
+        </h1>
+        <p class="small w-60 mx-auto "> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus hendrerit suscipit egestas. Nunc eget congue  ante. Vivamus ut sapien et ex volutpat tincidunt at felis nunc eget congue  ante. Vivamus ut sapien.
+        </p>
+    </div>
+    <!-- img& form -->
+    <div class="row  bg-green gx-0 px-6 rounded-4 ">
+        <!-- img -->
+        <div class=" col-6 p-0 rounded-4">
+            <img class="w-100 h-100 d-block img rounded-4 rounded-end " src="images/image 29.png">
+        </div>
+        <!-- form -->
+         <div class=" col-6 p-5 bg-green rounded-4 ">
+            <form class="">
+                <div class="my-4 ">
+                    <label for="exampleInputPassword1" class="form-label white-text ">full name</label>
+                    <input type="password" class="form-control rounded-pill bg-transparent border border-1  " id="exampleInputPassword1" placeholder="Enter your full name">
+                </div>
+                <div class="my-4 ">
+                    <label for="exampleInputEmail1" class="form-label white-text ">Email</label>
+                    <input type="email" class="form-control rounded-pill  bg-transparent border border-1 " id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter your email">
+                </div>
+                <div class="my-4">
+                    <label for="exampleInputPassword1" class="form-label white-text ">Message</label>
+                    <input type="password" class="form-control rounded-pill bg-transparent border border-1 " id="exampleInputPassword1" placeholder=" Enter your message ">
+                </div>
+                <button type="submit" class="btn  bg-white text  w-100 rounded-pill fw-bold my-4 ">Read More</button>
+             </form>  
+        </div>
+
+
+       
+
+    </div>     
+
+    </section>
+    <!-- part11 -->
+    <!-- footer -->
+    <footer class="bg-green">
+        <div class="d-flex">
+            <!-- col-1 -->
+             <div class=" p-5 w-30">
+               <a class="navbar-brand  fs-3 white-text " href="#">EcoSculpt</a>
+                <p class="small  mx-auto pt-4 text-white ">Lorem ipsum dolor sit amet, conse
+                    ctetur adipiscing elit. Vivamus hes
+                    ndrerit suscipit egestas.
+                </p>
+
+             </div>
+
+        </div>
+
+    </footer>
+
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+</body>
+
+</html>

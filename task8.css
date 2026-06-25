@@ -1,0 +1,83 @@
+.h-px{
+    height: 506px;
+}
+.text{
+  color:rgba(45, 168, 132, 1)
+}
+.gray-text{
+  color: rgba(82, 82, 82, 1);
+}
+.white-text{
+  color: white;
+}
+.bg-green{
+  background-color: rgba(45, 168, 132, 1);
+}
+.w-30{
+  width: 30%;
+}
+.w-60{
+  width: 60%;
+}
+.bg-img{
+ background-image: url("images/Image Placeholder (1).png");
+  min-height: 110vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.w-15{
+  width:15%;
+}
+.bg-white{
+  background-color: white;
+}
+.custom-fs{
+  font-size: 128px;
+}
+.custom-w{
+  width: 11% ;
+}
+.h-s{
+  height: 2px;
+}
+.green-border{
+  border-bottom: 1px solid rgba(45, 168, 132, 1);
+}
+.white-border{
+  border-bottom: 1px solid white;
+}
+.hr-white{
+    height: 2px;
+    background-color: #fff;
+    border: 0;
+}
+.big-text{
+    font-size: 6rem;
+}
+.gap-y {
+    gap: 18rem !important;
+}
+.dark-text{
+  color: #000;
+}
+.accordion-button:not(.collapsed){
+    background-color: #2DA884 !important;
+    color: white !important;
+}
+
+.accordion-button:focus{
+    box-shadow: none !important;
+}
+.accordion-button::after{
+    filter: brightness(0) invert(1);
+}
+.img{
+    object-fit: cover;
+}
+/* مهم */
+.form-control::placeholder {
+  color: white;
+  opacity: 1;
+}
+
